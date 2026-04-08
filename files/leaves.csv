@@ -1,0 +1,31 @@
+leave_id,employee_id,type_conge,date_debut,date_fin,nb_jours,statut,date_demande,approuve_par,commentaire
+1,8,conges_payes,2024-01-15,2024-01-19,5,approuve,2023-12-01,7,Vacances hiver
+2,9,conges_payes,2024-02-05,2024-02-09,5,approuve,2024-01-10,7,Congés personnels
+3,20,maladie,2024-01-22,2024-01-24,3,approuve,2024-01-22,19,Arrêt maladie
+4,16,conges_payes,2024-02-26,2024-03-08,10,approuve,2024-01-15,15,Vacances carnaval
+5,25,formation,2024-03-04,2024-03-06,3,approuve,2024-02-01,3,Formation Power BI
+6,12,conges_payes,2024-04-01,2024-04-12,10,approuve,2024-02-20,3,Vacances printemps
+7,39,maladie,2024-03-18,2024-03-20,3,approuve,2024-03-18,7,Arrêt maladie
+8,44,maternite,2024-04-01,2024-07-24,83,approuve,2024-01-05,2,Congé maternité
+9,17,conges_payes,2024-05-06,2024-05-17,10,approuve,2024-03-15,15,Vacances mai
+10,7,conges_payes,2024-06-17,2024-06-28,10,approuve,2024-04-10,3,Vacances été
+11,10,conges_payes,2024-07-01,2024-07-26,20,approuve,2024-04-20,3,Vacances été
+12,29,conges_payes,2024-07-08,2024-07-19,10,approuve,2024-05-01,3,Vacances été
+13,21,conges_payes,2024-07-15,2024-08-02,15,approuve,2024-05-10,19,Vacances été
+14,23,formation,2024-06-10,2024-06-12,3,approuve,2024-05-15,22,Formation réseau Cisco
+15,5,conges_payes,2024-08-05,2024-08-23,15,approuve,2024-05-20,2,Vacances été
+16,15,conges_payes,2024-08-12,2024-08-23,10,approuve,2024-06-01,1,Vacances été
+17,33,maladie,2024-07-22,2024-07-25,4,approuve,2024-07-22,31,Arrêt maladie
+18,42,conges_payes,2024-08-26,2024-09-06,10,approuve,2024-06-15,3,Vacances fin été
+19,47,formation,2024-09-16,2024-09-20,5,approuve,2024-07-10,29,Formation PRINCE2
+20,14,conges_payes,2024-10-21,2024-10-25,5,approuve,2024-09-02,4,Vacances toussaint
+21,27,conges_payes,2024-10-28,2024-11-01,5,approuve,2024-09-15,26,Vacances toussaint
+22,18,conges_payes,2024-12-23,2025-01-03,10,approuve,2024-10-01,15,Vacances Noël
+23,37,conges_payes,2024-12-23,2025-01-03,10,approuve,2024-10-01,19,Vacances Noël
+24,49,maladie,2024-11-04,2024-11-06,3,approuve,2024-11-04,3,Arrêt maladie
+25,26,conges_payes,2024-12-26,2025-01-10,12,approuve,2024-10-15,3,Vacances fin d'année
+26,13,conges_payes,2024-12-26,2025-01-03,7,approuve,2024-10-20,4,Vacances Noël
+27,36,formation,2024-11-18,2024-11-22,5,approuve,2024-10-01,1,Formation management communication
+28,28,conges_payes,2024-12-23,2024-12-31,7,approuve,2024-10-25,19,Vacances Noël
+29,46,conges_payes,2024-12-26,2025-01-03,7,approuve,2024-11-01,2,Vacances Noël
+30,35,rtt,2024-11-29,2024-11-29,1,approuve,2024-11-15,34,RTT

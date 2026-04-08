@@ -1,0 +1,21 @@
+product_id,product_name,product_code,category,prix_unitaire_ht,cout_revient,stock_disponible,stock_minimum,fournisseur_principal,date_lancement,actif,description
+1,TechSuite Pro,SOFT-001,Logiciel,4500,800,999,50,Microsoft,2020-01-15,1,Suite logicielle enterprise
+2,DataGuard Premium,SOFT-002,Logiciel,6200,1100,999,30,IBM,2019-06-01,1,Solution sécurité des données
+3,ERP Connect,SOFT-003,Logiciel,8900,2200,999,20,SAP,2018-03-20,1,Module ERP intégration
+4,CloudSync Basic,CLOUD-001,Cloud,2400,350,999,100,AWS,2021-09-10,1,Synchronisation cloud basique
+5,CloudSync Enterprise,CLOUD-002,Cloud,5600,900,999,50,AWS,2021-09-10,1,Synchronisation cloud entreprise
+6,ServerPack 4U,HARD-001,Matériel,12500,7800,45,10,Dell,2020-11-01,1,Serveur rack 4U haute performance
+7,WorkStation Elite,HARD-002,Matériel,3500,1900,120,30,HP,2021-04-15,1,Poste de travail haute performance
+8,NetSwitch 48P,HARD-003,Matériel,2800,1600,38,8,Cisco,2019-08-22,1,Switch réseau 48 ports
+9,BusinessPhone X,HARD-004,Matériel,2100,1200,95,25,Cisco,2022-02-01,1,Téléphone IP entreprise
+10,TabletPro 12,HARD-005,Matériel,1800,950,67,20,Apple,2023-01-01,1,Tablette professionnelle
+11,SecureBackup Cloud,CLOUD-003,Cloud,1400,200,999,100,AWS,2020-07-14,1,Sauvegarde cloud sécurisée
+12,HelpDesk Pro,SOFT-004,Logiciel,1200,280,999,50,Zendesk,2019-12-01,1,Logiciel helpdesk
+13,Analytics Studio,SOFT-005,Logiciel,3200,720,999,30,Tableau,2021-05-18,1,Plateforme analytics
+14,CyberShield,SOFT-006,Logiciel,4800,1050,999,20,Palo Alto,2020-03-10,1,Solution cybersécurité
+15,SmartPrint 5000,HARD-006,Matériel,850,420,88,20,HP,2018-10-05,1,Imprimante multifonction
+16,NAS Storage 100TB,HARD-007,Matériel,8200,5100,22,5,Synology,2021-07-20,1,Serveur NAS 100TB
+17,VPN Gateway Pro,SOFT-007,Logiciel,3700,820,999,30,Fortinet,2019-02-28,1,Solution VPN entreprise
+18,USB Hub Pro 7P,HARD-008,Matériel,450,180,230,50,Anker,2022-05-12,1,Hub USB 7 ports
+19,Monitoring 360,SOFT-008,Logiciel,2700,580,999,30,Datadog,2020-09-15,1,Surveillance infrastructure
+20,WebCam 4K Pro,HARD-009,Matériel,320,140,165,40,Logitech,2021-11-20,1,Webcam 4K professionnelle

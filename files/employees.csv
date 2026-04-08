@@ -1,0 +1,51 @@
+employee_id,first_name,last_name,email,phone,hire_date,job_title,department_id,manager_id,salary,bonus_pct,status,birth_date,gender,city,country
+1,Jean,Dupont,jean.dupont@techcorp.fr,0601234567,2018-03-12,Directeur Général,1,,12000,15,actif,1975-06-14,M,Paris,France
+2,Marie,Lambert,marie.lambert@techcorp.fr,0612345678,2019-01-15,DRH,2,1,9500,12,actif,1980-03-22,F,Paris,France
+3,Ahmed,Benali,ahmed.benali@techcorp.fr,0623456789,2017-07-01,DSI,3,1,10500,12,actif,1978-11-05,M,Lyon,France
+4,Sophie,Martin,sophie.martin@techcorp.fr,0634567890,2020-05-20,DAF,4,1,9800,12,actif,1982-09-17,F,Paris,France
+5,Pierre,Durand,pierre.durand@techcorp.fr,0645678901,2019-09-10,Responsable RH,2,2,6200,8,actif,1985-02-28,M,Marseille,France
+6,Clara,Petit,clara.petit@techcorp.fr,0656789012,2021-02-14,Chargée RH,2,5,4800,5,actif,1993-07-11,F,Paris,France
+7,Lucas,Bernard,lucas.bernard@techcorp.fr,0667890123,2020-11-03,Ingénieur Logiciel Senior,3,3,6800,10,actif,1987-04-19,M,Lyon,France
+8,Emma,Leroy,emma.leroy@techcorp.fr,0678901234,2021-06-01,Ingénieure Logiciel,3,7,5400,8,actif,1991-12-30,F,Nantes,France
+9,Théo,Moreau,theo.moreau@techcorp.fr,0689012345,2022-01-10,Développeur Junior,3,7,3800,5,actif,1997-08-22,M,Lyon,France
+10,Inès,Simon,ines.simon@techcorp.fr,0690123456,2018-08-15,Architecte Système,3,3,7900,10,actif,1983-01-09,F,Paris,France
+11,Karim,Hamidi,karim.hamidi@techcorp.fr,0601122334,2019-04-22,DevOps Engineer,3,3,6500,8,actif,1989-05-14,M,Lyon,France
+12,Lucie,Fontaine,lucie.fontaine@techcorp.fr,0612233445,2021-09-13,Data Engineer,3,3,6200,8,actif,1990-11-27,F,Bordeaux,France
+13,Romain,Girard,romain.girard@techcorp.fr,0623344556,2020-03-02,Contrôleur de Gestion,4,4,5900,7,actif,1988-07-03,M,Paris,France
+14,Fatima,Okafor,fatima.okafor@techcorp.fr,0634455667,2022-06-20,Analyste Financière,4,13,4500,5,actif,1995-03-16,F,Lille,France
+15,Nicolas,Rousseau,nicolas.rousseau@techcorp.fr,0645566778,2017-12-05,Responsable Commercial,5,1,7200,15,actif,1981-10-08,M,Paris,France
+16,Amandine,Chevalier,amandine.chevalier@techcorp.fr,0656677889,2020-07-14,Commerciale Senior,5,15,5600,12,actif,1986-04-25,F,Bordeaux,France
+17,Olivier,Mercier,olivier.mercier@techcorp.fr,0667788990,2021-11-29,Commercial,5,15,4200,10,actif,1992-06-18,M,Nantes,France
+18,Yasmine,Brahim,yasmine.brahim@techcorp.fr,0678899001,2023-02-06,Commercial Junior,5,15,3500,8,actif,1999-01-30,F,Paris,France
+19,Hugo,Lemaire,hugo.lemaire@techcorp.fr,0689900112,2019-05-17,Chef de Projet Marketing,6,1,6800,10,actif,1984-09-12,M,Paris,France
+20,Léa,Perrin,lea.perrin@techcorp.fr,0690011223,2021-03-08,Chargée Marketing Digital,6,19,4900,7,actif,1994-02-05,F,Lyon,France
+21,Maxime,Blanc,maxime.blanc@techcorp.fr,0601234001,2022-09-19,Community Manager,6,19,3900,5,actif,1996-11-21,M,Marseille,France
+22,Nadia,Caron,nadia.caron@techcorp.fr,0612340012,2018-06-11,Responsable Support,7,3,6100,7,actif,1983-08-07,F,Paris,France
+23,Stéphane,Garnier,stephane.garnier@techcorp.fr,0623400123,2020-10-26,Technicien Support N2,7,22,4300,5,actif,1990-04-14,M,Lyon,France
+24,Pauline,Meunier,pauline.meunier@techcorp.fr,0634001234,2021-07-05,Technicienne Support N1,7,22,3700,5,actif,1995-12-03,F,Paris,France
+25,Jordan,Leclercq,jordan.leclercq@techcorp.fr,0640012345,2023-04-17,Data Analyst,3,3,5100,7,actif,1998-07-09,M,Nantes,France
+26,Céline,Dupuis,celine.dupuis@techcorp.fr,0601230001,2016-01-10,Ingénieure QA Senior,3,10,6700,8,actif,1985-03-28,F,Paris,France
+27,Baptiste,Colin,baptiste.colin@techcorp.fr,0612300012,2022-11-14,Ingénieur QA,3,26,4600,5,actif,1994-09-11,M,Lyon,France
+28,Manon,Gautier,manon.gautier@techcorp.fr,0623000123,2023-08-28,Stagiaire Marketing,6,19,1500,0,actif,2001-05-19,F,Paris,France
+29,Alexis,Renard,alexis.renard@techcorp.fr,0630001234,2015-04-03,Chef de Projet IT Senior,3,3,7500,10,actif,1979-12-15,M,Paris,France
+30,Valérie,Morin,valerie.morin@techcorp.fr,0600123456,2014-09-22,Comptable Senior,4,4,5500,6,actif,1977-06-30,F,Lyon,France
+31,Sébastien,Laurent,sebastien.laurent@techcorp.fr,0611234567,2013-11-18,Responsable Achat,8,1,6900,8,actif,1976-08-24,M,Paris,France
+32,Aurélie,Thomas,aurelie.thomas@techcorp.fr,0622345678,2020-02-03,Acheteuse,8,31,4700,5,actif,1989-01-17,F,Bordeaux,France
+33,Vincent,Robert,vincent.robert@techcorp.fr,0633456789,2021-05-10,Acheteur,8,31,4400,5,actif,1991-07-06,M,Nantes,France
+34,Chloé,Richard,chloe.richard@techcorp.fr,0644567890,2022-08-22,Responsable Juridique,9,1,8200,8,actif,1984-11-29,F,Paris,France
+35,Florian,Roux,florian.roux@techcorp.fr,0655678901,2023-01-16,Juriste,9,34,5200,5,actif,1993-04-07,M,Paris,France
+36,Sandra,David,sandra.david@techcorp.fr,0666789012,2019-08-05,Responsable Communication,6,1,6400,8,actif,1982-10-13,F,Paris,France
+37,Thomas,Barbier,thomas.barbier@techcorp.fr,0677890123,2021-12-01,Graphiste,6,36,4100,4,actif,1993-06-22,M,Lyon,France
+38,Isabelle,Faure,isabelle.faure@techcorp.fr,0688901234,2018-04-09,Assistante de Direction,1,1,4600,5,actif,1980-02-18,F,Paris,France
+39,Grégoire,Arnaud,gregoire.arnaud@techcorp.fr,0699012345,2023-07-03,Développeur Full-Stack,3,7,4800,6,actif,1997-03-25,M,Bordeaux,France
+40,Delphine,Brun,delphine.brun@techcorp.fr,0600112233,2020-09-14,Responsable Formation,2,2,5800,6,actif,1984-07-16,F,Paris,France
+41,Marc,Gilles,marc.gilles@techcorp.fr,0611223344,2016-05-23,Analyste Crédit,4,4,5300,6,actif,1981-09-04,M,Paris,France
+42,Julie,Noel,julie.noel@techcorp.fr,0622334455,2022-03-07,Ingénieure Données,3,12,5000,6,actif,1993-12-10,F,Nantes,France
+43,Rémi,Picard,remi.picard@techcorp.fr,0633445566,2017-10-30,Responsable Sécurité SI,3,3,7800,10,actif,1980-05-21,M,Paris,France
+44,Caroline,Gros,caroline.gros@techcorp.fr,0644556677,2021-08-16,Chargée de Recrutement,2,5,4600,5,actif,1990-08-08,F,Lyon,France
+45,Patrick,Henry,patrick.henry@techcorp.fr,0655667788,2015-02-11,Directeur Technique Adjoint,3,3,8900,10,actif,1975-11-19,M,Paris,France
+46,Mélanie,Legrand,melanie.legrand@techcorp.fr,0666778899,2023-10-02,Stagiaire RH,2,5,1400,0,actif,2002-01-08,F,Paris,France
+47,Antoine,Muller,antoine.muller@techcorp.fr,0677889900,2019-06-24,Business Analyst,3,29,5700,8,actif,1988-04-11,M,Lyon,France
+48,Hélène,Bourgeois,helene.bourgeois@techcorp.fr,0688990011,2020-12-07,UX Designer,6,19,5500,7,actif,1989-10-26,F,Paris,France
+49,Damien,Masson,damien.masson@techcorp.fr,0699001122,2022-04-18,Ingénieur Cloud,3,11,6300,8,actif,1991-02-14,M,Bordeaux,France
+50,Sylvie,Bertrand,sylvie.bertrand@techcorp.fr,0600223344,2014-07-07,Responsable Comptabilité,4,4,6600,7,actif,1974-04-29,F,Paris,France

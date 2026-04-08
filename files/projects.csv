@@ -1,0 +1,16 @@
+project_id,project_name,project_code,department_id,chef_projet_id,budget,budget_consomme,date_debut,date_fin_prevue,date_fin_reelle,statut,priorite,description
+1,Migration Cloud AWS,PROJ-001,3,29,180000,162000,2022-01-15,2022-12-31,2023-02-14,termine,haute,Migration de l'infrastructure on-premise vers AWS
+2,Refonte Site Web,PROJ-002,6,19,95000,88000,2022-06-01,2023-03-31,2023-04-10,termine,moyenne,Refonte complète du site corporate et e-commerce
+3,ERP Next Gen,PROJ-003,3,29,450000,287000,2023-03-01,2024-12-31,,en_cours,critique,Déploiement du nouvel ERP groupe
+4,Campagne Acquisition Q1,PROJ-004,6,19,60000,54000,2024-01-01,2024-03-31,2024-03-28,termine,moyenne,Campagne marketing d'acquisition nouveaux clients
+5,Plateforme Data Lake,PROJ-005,3,43,320000,145000,2023-09-01,2025-06-30,,en_cours,haute,Création du data lake centralisé
+6,Application Mobile,PROJ-006,3,7,220000,198000,2022-09-01,2023-09-30,2023-10-15,termine,haute,Application mobile iOS et Android
+7,Formation Cybersécurité,PROJ-007,2,40,35000,31000,2023-10-01,2024-01-31,2024-01-25,termine,moyenne,Programme formation cybersécurité tous employés
+8,Automatisation RH,PROJ-008,2,5,75000,42000,2024-02-01,2024-10-31,,en_cours,haute,Automatisation processus RH et paie
+9,CRM Salesforce,PROJ-009,5,15,130000,125000,2022-04-01,2023-03-31,2023-05-20,termine,haute,Déploiement CRM Salesforce
+10,Certification ISO 27001,PROJ-010,3,43,55000,49000,2023-07-01,2024-03-31,2024-04-02,termine,critique,Obtention certification sécurité ISO 27001
+11,Portail Fournisseurs,PROJ-011,8,31,88000,32000,2024-03-01,2024-12-31,,en_cours,moyenne,Portail digital gestion fournisseurs
+12,Chatbot Support,PROJ-012,7,22,45000,41000,2023-05-01,2023-11-30,2023-12-10,termine,moyenne,Implémentation chatbot IA premier niveau
+13,RGPD Conformité 2024,PROJ-013,9,34,40000,38000,2024-01-01,2024-06-30,2024-06-25,termine,critique,Mise en conformité RGPD et audit
+14,Refonte Intranet,PROJ-014,6,48,70000,18000,2024-06-01,2025-03-31,,en_cours,basse,Refonte de l'intranet employés
+15,BI Dashboard Finances,PROJ-015,4,13,55000,52000,2023-01-15,2023-09-30,2023-10-05,termine,haute,Tableaux de bord financiers temps réel

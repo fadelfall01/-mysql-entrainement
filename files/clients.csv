@@ -1,0 +1,27 @@
+client_id,company_name,contact_nom,contact_prenom,email,telephone,secteur,chiffre_affaires,nb_employes,pays,ville,date_creation,compte_manager_id,segment,statut
+1,Accenture France,Dubois,François,f.dubois@accenture.fr,0140123456,Conseil,2500000,450,France,Paris,2019-03-15,15,grand_compte,actif
+2,Capgemini,Moreau,Isabelle,i.moreau@capgemini.fr,0147234567,ESN,1800000,320,France,Paris,2018-07-22,15,grand_compte,actif
+3,Orange Business,Laurent,Philippe,p.laurent@orange.fr,0158345678,Télécom,3200000,680,France,Paris,2017-11-08,15,grand_compte,actif
+4,Société Générale,Petit,Nathalie,n.petit@socgen.fr,0142456789,Finance,4500000,950,France,Paris,2020-01-20,16,grand_compte,actif
+5,Michelin,Roussel,Jean-Marc,jm.roussel@michelin.fr,0473567890,Industrie,2100000,520,France,Clermont-Ferrand,2019-09-14,15,grand_compte,actif
+6,Airbus,Fontaine,Claire,c.fontaine@airbus.fr,0561678901,Aéronautique,5800000,1200,France,Toulouse,2018-04-03,15,grand_compte,actif
+7,SNCF Réseau,Garnier,Thierry,t.garnier@sncf.fr,0153789012,Transport,3700000,820,France,Paris,2020-06-11,16,grand_compte,actif
+8,Carrefour,Blanc,Sandrine,s.blanc@carrefour.fr,0141890123,Distribution,2900000,650,France,Massy,2019-12-05,17,grand_compte,actif
+9,Total Energies,Martin,Éric,e.martin@total.fr,0147901234,Énergie,6200000,1400,France,Paris,2017-08-19,15,grand_compte,actif
+10,Renault Group,Bernard,Mélanie,m.bernard@renault.fr,0176012345,Automobile,4800000,1100,France,Boulogne-Billancourt,2018-02-27,16,grand_compte,actif
+11,Decathlon,Simon,Luc,l.simon@decathlon.fr,0320123456,Distribution,1500000,280,France,Lille,2021-01-18,17,grand_compte,actif
+12,EDF,Thomas,Véronique,v.thomas@edf.fr,0140234567,Énergie,5100000,980,France,Paris,2019-05-07,16,grand_compte,actif
+13,BNP Paribas,Richard,Antoine,a.richard@bnp.fr,0140345678,Finance,5500000,1050,France,Paris,2018-10-23,15,grand_compte,actif
+14,Thales Group,Durand,Patricia,p.durand@thales.fr,0157456789,Défense,3400000,780,France,Paris,2020-08-14,16,grand_compte,actif
+15,Veolia,Lefevre,Charles,c.lefevre@veolia.fr,0171567890,Environnement,2700000,590,France,Aubervilliers,2021-03-02,16,grand_compte,actif
+16,Sanofi,Morin,Julie,j.morin@sanofi.fr,0149678901,Pharma,4200000,900,France,Paris,2019-07-30,15,grand_compte,actif
+17,L'Oréal,Girard,Michel,m.girard@loreal.fr,0147789012,Cosmétique,3800000,850,France,Clichy,2017-12-12,17,grand_compte,actif
+18,LVMH,Roux,Cécile,c.roux@lvmh.fr,0144890123,Luxe,7200000,1600,France,Paris,2018-06-25,15,grand_compte,actif
+19,AXA France,Faure,Nicolas,n.faure@axa.fr,0156901234,Assurance,4600000,1020,France,Paris,2020-09-08,16,grand_compte,actif
+20,Danone,Gros,Amélie,a.gros@danone.fr,0141012345,Agroalimentaire,2300000,480,France,Paris,2021-05-19,15,grand_compte,actif
+21,StartupTech,Dupont,Alexis,a.dupont@startuptech.fr,0612345001,Tech,350000,45,France,Paris,2022-02-14,16,pme,actif
+22,Consortium Digital,Mercier,Sophie,s.mercier@cdigital.fr,0623456002,Tech,580000,78,France,Bordeaux,2021-11-07,17,pme,actif
+23,InnovateBusiness,Chevalier,Paul,p.chevalier@innovate.fr,0634567003,Conseil,420000,52,France,Lyon,2022-07-21,15,pme,actif
+24,MediaGroup Sud,Arnaud,Laure,l.arnaud@mediasud.fr,0645678004,Médias,290000,38,France,Marseille,2023-01-09,16,pme,actif
+25,NordLogistic,Picard,Julien,j.picard@nordlog.fr,0656789005,Logistique,680000,95,France,Lille,2021-08-15,17,pme,actif
+26,WestCom,Renard,Sylvie,s.renard@westcom.fr,0667890006,Communication,210000,28,France,Nantes,2023-04-30,15,pme,actif
